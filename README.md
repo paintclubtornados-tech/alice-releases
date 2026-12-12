@@ -7,7 +7,7 @@ Alice is not a chatbot that only answers with text. It reads and writes files, c
 ## Features
 
 - **Always-on-top panel** — Island or Notch shape, idle and expanded sizes set separately, open on click or hover, hides itself when an app goes fullscreen.
-- **Chat with the model of your choice** — one built-in AI provider, plus any provider that speaks an [OI]-compatible API with your own base URL and key. Swap the model at any time.
+- **Chat with the model of your choice** — one built-in AI provider, plus any provider with a chat-completions API with your own base URL and key. Swap the model at any time.
 - **62 real tools** — files and folders, word-processing and spreadsheet and presentation documents, shell, background jobs, system info, opening apps, web search, weather, and web projects. Tools are called on demand, so the full set never eats your token budget.
 - **Code window** — start a project or import a folder, editor, per-turn Diff tab, site preview with click-to-annotate.
 - **Skills** — install from a skill folder on your computer, then call one with `@skill-name`.
